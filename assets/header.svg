@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Rafael Cartaxo</title>
+<desc id="desc">Engenharia de qualidade. Soluções com IA aplicada. Contexto, construção e validação.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101f30"/><stop offset="1" stop-color="#142d3b"/></linearGradient></defs>
+<rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+<path d="M0 338H1200" stroke="#50dbc2" stroke-width="4"/>
+<g fill="none" stroke="#2c5262" stroke-width="1"><path d="M850 0V340M950 0V340M1050 0V340M1150 0V340M800 70H1200M800 170H1200M800 270H1200"/></g>
+<text x="54" y="64" fill="#6ee7d1" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">QUALIDADE · ENGENHARIA · IA APLICADA</text>
+<text x="50" y="137" fill="#f3f7fc" font-family="Arial,sans-serif" font-size="58" font-weight="700">Rafael Cartaxo</text>
+<text x="54" y="190" fill="#c6d5e2" font-family="Arial,sans-serif" font-size="24">Construindo soluções com qualidade.</text>
+<text x="54" y="270" fill="#91aabd" font-family="Arial,sans-serif" font-size="18">CONTEXTO</text>
+<path d="M170 264H201M194 259L201 264L194 269" stroke="#50dbc2" fill="none" stroke-width="2"/>
+<text x="219" y="270" fill="#91aabd" font-family="Arial,sans-serif" font-size="18">CONSTRUÇÃO</text>
+<path d="M365 264H396M389 259L396 264L389 269" stroke="#50dbc2" fill="none" stroke-width="2"/>
+<text x="414" y="270" fill="#91aabd" font-family="Arial,sans-serif" font-size="18">VALIDAÇÃO</text>
+<g fill="none" stroke="#50dbc2" stroke-width="2"><path d="M911 112L1050 170L911 233Z"/><circle cx="911" cy="112" r="13" fill="#142d3b"/><circle cx="1050" cy="170" r="13" fill="#142d3b"/><circle cx="911" cy="233" r="13" fill="#142d3b"/><circle cx="974" cy="170" r="34" opacity="0.35"/></g>
+<path d="M962 171L971 180L988 160" stroke="#6ee7d1" stroke-width="3" fill="none"/>
+</svg>

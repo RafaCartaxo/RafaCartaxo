@@ -1,65 +1,77 @@
-<div align="center">
-
-# Rafael Cartaxo
-
-### QA Engineer · Quality Engineering · Test Automation
-
-Testes funcionais, exploratórios e de regressão em APIs, aplicações web e mobile — com foco em qualidade de produto, automação e processos claros.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-cartaxo)
-[![GitHub](https://img.shields.io/badge/GitHub-RafaCartaxo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RafaCartaxo)
-
-</div>
-
-## Sobre mim
-
-Atuo com qualidade de software, investigação de inconsistências, validação de regras de negócio, documentação de bugs e homologação. Também desenvolvo produtos próprios e estruturas operacionais para conectar QA, desenvolvimento, documentação e entrega com uma abordagem QA-first.
-
-Atualmente, estou ampliando minha atuação em automação E2E com **Cypress** e **Playwright**, além de continuar evoluindo práticas de qualidade, arquitetura e documentação técnica.
-
-## Projetos em destaque
-
-| Projeto | O que representa |
-| --- | --- |
-| [Operating Vault](https://github.com/RafaCartaxo/operating-vault) | Sistema operacional multi-projeto para demandas, processos, templates, boards, documentação e handoff entre QA e DEV. |
-| **Brainwork** | Sistema de conhecimento e operação de QA, apresentado por estudos e casos sanitizados. |
-| [NX Gest](https://github.com/RafaCartaxo/nxgest) | Plataforma modular de gestão operacional com Node.js, TypeScript, React, PostgreSQL e arquitetura modular. |
-| **Fluxa** | Aplicação financeira própria em desenvolvimento, com Go, React, TypeScript, Vite, SQLite e processo QA-first. |
-
-> Os projetos próprios são desenvolvidos com arquitetura definida, documentação progressiva e validação orientada por critérios claros.
-
-## Stack
-
-### QA e automação
-
-<p>
-  <img src="https://cdn.simpleicons.org/cypress/69D3A7" alt="Cypress" height="40" />
-  <img src="https://playwright.dev/img/playwright-logo.svg" alt="Playwright" height="40" />
-  <img src="https://cdn.simpleicons.org/selenium/43B02A" alt="Selenium" height="40" />
-  <img src="https://cdn.simpleicons.org/ruby/CC342D" alt="Ruby" height="40" />
+<p align="center">
+  <img src="assets/header.svg" alt="Rafael Cartaxo — Engenharia de qualidade, soluções com IA aplicada e automação" width="100%" />
 </p>
 
-`Cypress` · `Playwright` · `Cucumber` · `RSpec` · `HTTParty` · `Robot Framework` · `Postman` · `Insomnia` · `Qase`
+<p align="center">
+  <a href="https://www.linkedin.com/in/rafael-cartaxo/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="portfolio/prumo.md">Prumo</a> &nbsp;·&nbsp;
+  <a href="portfolio/brainwork.md">Brainwork</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RafaCartaxo/nxgest">NX Gest</a>
+</p>
 
-### Desenvolvimento
+# Olá, sou Rafael Cartaxo
 
-![Development](https://skillicons.dev/icons?i=go,nodejs,ts,react,vite,tailwind,express,postgres,sqlite)
+**Quality Engineer · IA aplicada ao desenvolvimento · Automação**
 
-`Go` · `Node.js` · `TypeScript` · `React` · `Vite` · `TailwindCSS` · `Express` · `PostgreSQL` · `SQLite`
+Construo ferramentas e fluxos para conectar **contexto, implementação e validação**. Minha base é a qualidade de software: testes de APIs, web e mobile, investigação de falhas e colaboração com desenvolvimento e produto. Hoje, amplio essa prática com desenvolvimento de soluções e orquestração de agentes de IA.
 
-### Processos e engenharia
+## O que estou construindo
 
-![Tools](https://skillicons.dev/icons?i=git,github,gitlab,docker)
+### Prumo · ferramenta em uso no meu fluxo de trabalho
 
-`Git` · `GitHub` · `GitLab` · `CI/CD` · `Scrum` · `Kanban` · `Clean Architecture` · `Documentação técnica`
+Um painel local que conecta demandas, documentação, casos de teste, evidências e automação. Desenvolvo o Prumo para transformar o processo de QA em um fluxo operável: preparar o trabalho, pedir apoio a agentes, acompanhar execuções e revisar os resultados.
 
-## Formação
+**Python · JavaScript · Markdown · Git · Playwright · integração com Maestro**
 
-- Pós-graduação Lato Sensu em Engenharia de Software com ênfase em Qualidade e Teste de Software — Anhanguera Educacional.
-- Curso Superior de Tecnologia em Sistemas para Internet — Centro Universitário de João Pessoa (Unipê).
+→ [Conheça o problema, a arquitetura e as decisões do Prumo](portfolio/prumo.md). O repositório permanece privado; a apresentação usa um exemplo genérico.
 
-## Vamos conversar?
+### Brainwork · conhecimento e operação por produto
 
-Estou aberto a conversar sobre qualidade de software, automação, processos de QA, arquitetura e desenvolvimento de produtos.
+Método de trabalho com contexto, skills, templates e registros versionados. Cada produto mantém seu próprio vault e histórico; o Prumo é a ferramenta que opera sobre essa estrutura, e o Maestro apoia a coordenação dos agentes.
 
-[![LinkedIn](https://img.shields.io/badge/Conecte--se_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-cartaxo)
+→ [Veja como método, ferramenta e agentes se conectam](portfolio/brainwork.md).
+
+### NX Gest · desenvolvimento de produto
+
+Plataforma modular de gestão operacional, com backend **Node.js / TypeScript / Express / PostgreSQL** e frontend **React / Vite**. Reúne regras de negócio, casos de uso, documentação de arquitetura, testes e fluxo de publicação.
+
+→ [Explore o repositório e a documentação técnica](https://github.com/RafaCartaxo/nxgest).
+
+## Como trabalho
+
+**Entender o problema → definir critérios → implementar → revisar → validar → registrar evidências.**
+
+- Organizo contexto e decisões em documentação versionada, com continuidade entre demandas e agentes.
+- Uso skills, templates e instruções de projeto para delimitar tarefas e critérios de entrega.
+- Integro testes de API e interface ao fluxo de desenvolvimento, com rastreabilidade entre caso, execução e evidência.
+- Reviso o trabalho assistido por IA e diferencio código gerado, teste executado e validação do produto.
+
+## Tecnologias no contexto certo
+
+| Frente | Ferramentas e prática |
+| --- | --- |
+| Qualidade e automação | Playwright, Cypress, Postman, Insomnia, Qase; testes funcionais, exploratórios e regressão |
+| IA aplicada ao fluxo | Maestro, Claude Code, Codex, skills, contratos de agentes e handoffs |
+| Ferramentas e produtos | Python, JavaScript, TypeScript, Node.js, React, Express, PostgreSQL |
+| Conhecimento e entrega | Obsidian, Markdown, Git, GitHub/GitLab, CI/CD e documentação técnica |
+| Experiência complementar | Ruby, Cucumber, RSpec, HTTParty, Selenium e Robot Framework |
+
+## Trajetória
+
+Atualmente, **Analista de Testes (QA) Pleno na Sogo Tecnologia**. Antes, atuei na Develcode com testes e automação de APIs e interfaces.
+
+Sou formado em **Sistemas para Internet pelo Unipê**, com especialização em **Engenharia de Software com ênfase em Qualidade e Teste de Software pela Anhanguera**.
+
+<details>
+<summary>Outras referências do meu trabalho</summary>
+
+- [Operating Vault](https://github.com/RafaCartaxo/operating-vault): organização de trabalho multi-projeto, templates e handoff QA → DEV.
+- [Ruby API Automation](https://github.com/RafaCartaxo/ruby-api-automation) e [Ruby Web Automation](https://github.com/RafaCartaxo/ruby-web-automation): histórico de estudos e prática de automação.
+
+</details>
+
+---
+
+**Vamos conversar sobre qualidade, ferramentas para engenharia e soluções com IA aplicada.**
+
+[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/rafael-cartaxo/)
